@@ -1,0 +1,14 @@
+MAFAZA GP - Generator Prompt Cerita Anak
+
+Isi folder:
+- index.html            : situs generator (halaman utama)
+- logo.png              : logo di samping judul
+- favicon-32.png, favicon-64.png, apple-touch-icon.png : ikon title bar tab browser
+- og-image.png          : gambar preview saat tautan dikirim ke WhatsApp
+- UNGGAH_KE_GITHUB.bat  : unggah otomatis ke GitHub Pages
+
+Cara:
+1. Ekstrak seluruh isi ZIP ke satu folder.
+2. Klik dua kali UNGGAH_KE_GITHUB.bat.
+3. Isi username GitHub, lalu nama repository (atau tekan Enter).
+4. Login GitHub bila diminta. Situs aktif di https://USERNAME.github.io/NAMA-REPO/
